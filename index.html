@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#0d0d0d" />
-  <meta name="description" content="Privacy Policy for NovaWriter — a local text and document editor by Crep. No internet, no ads, no tracking." />
-  <title>Privacy Policy — NovaWriter</title>
+  <meta name="description" content="Privacy Policy for CleanSlate — a local storage cleaning and optimization tool by Crep." />
+  <title>Privacy Policy — CleanSlate</title>
+  <link rel="preconnect" href="https://play.google.com" />
   <style>
     /* ===== Base ===== */
     :root {
@@ -19,12 +20,12 @@
       --text-2: #aaaaaa;
       --text-3: #888888;
       --text-footer: #666;
-      /* NovaWriter brand accent — violet */
-      --accent-a: #c084fc;
-      --accent-b: #a855f7;
-      --accent-link: #d8b4fe;
-      --accent-link-hover: #e9d5ff;
-      --accent-aura: rgba(168, 85, 247, 0.12);
+      /* CleanSlate brand accent */
+      --accent-a: #00e6a5;
+      --accent-b: #00b4d8;
+      --accent-link: #5eead4;
+      --accent-link-hover: #99f6e4;
+      --accent-aura: rgba(0, 230, 165, 0.08);
       --ease-std: cubic-bezier(0.4, 0, 0.2, 1);
     }
 
@@ -40,8 +41,8 @@
       padding-bottom: 4rem;
       background-color: var(--bg);
       background-image:
-        radial-gradient(circle at 0% 0%, rgba(192, 132, 252, 0.10), transparent 45%),
-        radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.09), transparent 45%);
+        radial-gradient(circle at 0% 0%, rgba(0, 230, 165, 0.08), transparent 45%),
+        radial-gradient(circle at 100% 100%, rgba(0, 180, 216, 0.07), transparent 45%);
       background-attachment: fixed;
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -54,7 +55,7 @@
     a {
       color: var(--accent-link);
       text-decoration: none;
-      border-bottom: 1px solid rgba(216, 180, 254, 0.30);
+      border-bottom: 1px solid rgba(94, 234, 212, 0.25);
       transition: color 0.2s ease, border-color 0.2s ease;
     }
     a:hover { color: var(--accent-link-hover); border-bottom-color: var(--accent-link-hover); }
@@ -190,6 +191,31 @@
     .intro-card p:first-child { margin-top: 0; }
     .intro-card p:last-child { margin-bottom: 0; }
 
+    /* ===== Advertising notice ===== */
+    .ad-notice {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin: 0 0 1.25rem;
+      padding: 1rem 1.25rem;
+      background: linear-gradient(145deg, rgba(0, 230, 165, 0.07), rgba(0, 180, 216, 0.05));
+      border: 1px solid rgba(0, 230, 165, 0.28);
+      border-radius: 16px;
+      box-shadow: 0 0 24px var(--accent-aura);
+    }
+    .ad-notice-icon {
+      font-size: 1.15rem;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+    .ad-notice-body p {
+      margin: 0;
+      color: var(--text-2);
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+    .ad-notice-body strong { color: var(--text); font-weight: 600; }
+
     /* ===== Policy cards ===== */
     .policy-list {
       display: flex;
@@ -242,7 +268,7 @@
       background: linear-gradient(135deg, var(--accent-a), var(--accent-b));
       font-size: 0.78rem;
       font-weight: 700;
-      color: #1a0a33;
+      color: #062026;
       flex-shrink: 0;
       letter-spacing: 0.02em;
     }
@@ -318,6 +344,8 @@
       .card-body p,
       .card-body ul { font-size: 0.88rem; }
       .meta-card { padding: 1rem 1.05rem; gap: 0.85rem 1.1rem; }
+      .ad-notice { padding: 0.9rem 1rem; }
+      .ad-notice-body p { font-size: 0.88rem; }
     }
 
     @media (max-width: 480px) {
@@ -356,16 +384,16 @@
 
       <header class="page-header">
         <h1>Privacy Policy</h1>
-        <p class="subtitle">NovaWriter</p>
+        <p class="subtitle">CleanSlate</p>
 
         <div class="meta-card">
           <div class="meta-item">
             <span class="meta-label">Effective date</span>
-            <span class="meta-value">21 November 2026</span>
+            <span class="meta-value">19 November 2026</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Last updated</span>
-            <span class="meta-value">21 November 2026</span>
+            <span class="meta-value">19 November 2026</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Contact</span>
@@ -375,9 +403,17 @@
       </header>
 
       <aside class="intro-card">
-        <p>This Privacy Policy applies to the mobile application <strong>NovaWriter</strong> (the “App”), published on Google Play by <strong>Crep</strong> (the “Developer”, “we”, “us”, or “our”). The Developer is based in Ukraine.</p>
+        <p>This Privacy Policy applies to the mobile application <strong>CleanSlate</strong> (the “App”), published on Google Play by <strong>Crep</strong> (the “Developer”, “we”, “us”, or “our”). The Developer is based in Ukraine.</p>
         <p>Contact email for privacy questions: <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
         <p>By installing or using the App, you agree to this Privacy Policy. If you do not agree, please do not use the App.</p>
+      </aside>
+
+      <!-- Advertising notice -->
+      <aside class="ad-notice" role="note" aria-label="Advertising notice">
+        <span class="ad-notice-icon" aria-hidden="true">📢</span>
+        <div class="ad-notice-body">
+          <p><strong>The App displays advertising provided by Google AdMob.</strong> AdMob may collect and process your advertising identifier and other data as described in Section 6 of this Policy. This is the only advertising service used by the App; no other advertising networks, analytics or tracking SDKs are used.</p>
+        </div>
       </aside>
 
       <div class="policy-list">
@@ -389,8 +425,8 @@
             <h2>Summary</h2>
           </header>
           <div class="card-body">
-            <p>NovaWriter is a text and document editor for mobile devices. It allows you to create documents, edit text, apply formatting, insert tables, lists and images, use headers and footers, styles and templates, check spelling, autosave your work, export documents to PDF, DOCX and TXT, and print documents.</p>
-            <p>All document creation, editing, autosaving, spelling checks, OCR where available, export and printing preparation are performed locally on your device. The App does not request internet access, does not require an account, does not include advertising, does not use analytics or crash-reporting services, and does not transmit your documents, document names, editing history or preferences to us or to any server operated by us.</p>
+            <p>CleanSlate is a device storage cleaning and optimization tool. It can scan your device storage, find duplicate files, large files and APK files, analyze storage usage, optimize memory, and delete files that you select. All scanning, analysis and cleaning is performed locally on your device. We do not operate a server, we do not require an account, and we do not receive or store your files, file names, storage contents or cleaning history.</p>
+            <p>The App shows advertising through Google AdMob. AdMob is a third-party service that may collect and process certain data, including your advertising identifier, as described in Section 6 of this Policy.</p>
           </div>
         </article>
 
@@ -404,15 +440,15 @@
             <p>We do not collect personal data from you. Specifically, we do not collect or receive:</p>
             <ul>
               <li>your name, email address, phone number or account data, because the App has no registration or account;</li>
-              <li>your documents, document contents, document names, drafts, autosaved data or editing history;</li>
-              <li>your OCR results or recognized text;</li>
-              <li>your spelling-check data or dictionary entries;</li>
-              <li>your recently opened documents, templates, bookmarks or preferences;</li>
+              <li>your files, file names, file contents, photos, videos, audio, documents or storage contents;</li>
+              <li>your cleaning history, scan results or lists of duplicate or large files;</li>
+              <li>your list of installed applications, except as processed locally on your device for display to you;</li>
               <li>your precise location;</li>
               <li>your contacts, camera, microphone or call data;</li>
-              <li>crash reports or usage analytics, because the App does not include analytics or crash-reporting services;</li>
-              <li>payment or purchase history, because the App has no in-app purchases, subscriptions or paid version.</li>
+              <li>crash reports or usage analytics, because the App does not include developer-operated analytics or crash-reporting services;</li>
+              <li>payment or purchase history, because the App has no in-app purchases or subscriptions.</li>
             </ul>
+            <p>Although we do not collect personal data directly, the App includes Google AdMob, a third-party advertising service that may collect and process data independently, as described in Section 6 of this Policy.</p>
           </div>
         </article>
 
@@ -423,8 +459,9 @@
             <h2>Local processing and storage</h2>
           </header>
           <div class="card-body">
-            <p>All document creation, editing, formatting, autosaving, spelling checks, OCR where available, export and printing preparation are performed locally on your device.</p>
-            <p>The App stores your documents, autosaved data, drafts, recently opened documents, templates and preferences locally on your device. These items are not transmitted to us. You can delete local data by deleting documents inside the App where such options are available, clearing the App’s local data in your device settings, or uninstalling the App.</p>
+            <p>All scanning, analysis, comparison and deletion operations are performed locally on your device. The App reads storage information and app usage statistics only to display results to you and to perform the actions you request. The only App feature that requires internet access is advertising through Google AdMob, as described in Section 6.</p>
+            <p>The App stores your preferences locally on your device, such as your cleaning settings, automatic deletion preferences, notification preferences, and similar app settings. These settings are not transmitted to us.</p>
+            <p>You can delete locally stored preferences by changing them inside the App or by uninstalling the App.</p>
           </div>
         </article>
 
@@ -435,12 +472,17 @@
             <h2>Permissions and device capabilities</h2>
           </header>
           <div class="card-body">
-            <p>The App is designed to work without broad access to your device storage and without internet access.</p>
+            <p>The App may request or use the following Android permissions and capabilities. Each is used only to provide the App’s stated functionality:</p>
             <ul>
-              <li><strong>No internet permission</strong> — the App does not request permission to access the internet and does not transmit data over the internet.</li>
-              <li><strong>System file picker instead of broad storage access</strong> — instead of requesting access to all files on your device, the App uses the Android system file picker (Storage Access Framework). You manually choose the specific file you want to open, and the App receives access only to the file or location you select.</li>
+              <li><strong>Internet access and network connection check</strong> — used to load advertising through Google AdMob and to check whether a connection is available. The App’s cleaning functions work without internet access.</li>
+              <li><strong>Background operation without interruption</strong> — allows long scans and cleaning tasks to continue reliably while the App is running in the background.</li>
+              <li><strong>Access to all files in device storage</strong> — allows the App to scan storage, detect duplicate, large and APK files, and delete files you select. This access is used only on your device and only for the functions you request.</li>
+              <li><strong>App usage statistics access</strong> — allows the App to show you information about app usage and storage usage on your device. This information is processed locally and is not transmitted to us.</li>
+              <li><strong>Notifications</strong> — allows the App to show you progress, results and status notifications.</li>
+              <li><strong>Permission to request deletion of applications</strong> — allows the App to ask the Android system to uninstall an application when you choose to do so. The App cannot uninstall applications silently and cannot modify other applications.</li>
+              <li><strong>Prevent device from sleeping during operation</strong> — keeps the device awake while a scan or cleaning task is in progress so the task can complete.</li>
+              <li><strong>Advertising identifier access</strong> — allows Google AdMob to access your advertising identifier for advertising purposes, as described in Section 6.</li>
             </ul>
-            <p>Other device capabilities used by the App are limited to providing its editing, viewing, export and printing functions on your device. The App does not use these capabilities to collect or transmit personal data.</p>
           </div>
         </article>
 
@@ -448,11 +490,10 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">05</span>
-            <h2>File access and document operations</h2>
+            <h2>Installed applications list</h2>
           </header>
           <div class="card-body">
-            <p>The App can open documents that you select through the Android system file picker. It can create and edit documents, autosave your work, export documents to PDF, DOCX and TXT, and prepare documents for printing. These operations are performed locally on your device.</p>
-            <p>If you choose to share or print a document through your device’s system share or print features, the document may be passed to the third-party app or print service you select. Such third-party apps and services operate under their own privacy policies. We do not control them and do not receive your document through those actions.</p>
+            <p>The App may display a list of applications installed on your device. This list is generated and processed locally on your device solely so that you can see it and choose what to clean or uninstall. We do not receive, store or transmit this list to our servers. The App cannot control, modify or interfere with other applications.</p>
           </div>
         </article>
 
@@ -460,11 +501,14 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">06</span>
-            <h2>OCR and spelling checks</h2>
+            <h2>Advertising and third-party services</h2>
           </header>
           <div class="card-body">
-            <p>Where the App offers OCR or text recognition, this processing is performed locally on your device. Recognized text and OCR results are not transmitted to us.</p>
-            <p>Spelling checks and related language processing are performed locally on your device. Spelling-check data is not transmitted to us.</p>
+            <p>The App displays advertising provided by Google AdMob, a service operated by Google. AdMob may collect and process data such as your advertising identifier (Advertising ID), IP address, approximate location derived from your IP address, device information, operating system version, ad interaction information such as impressions and clicks, and diagnostic information. This data is collected and processed by Google and its advertising partners under Google’s own privacy policies, not by us.</p>
+            <p>We do not receive your advertising identifier or other personal data from AdMob. We do not use any other advertising networks, analytics services, crash-reporting services or tracking SDKs.</p>
+            <p>You can learn about how Google uses data from apps that use its services here: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
+            <p>You can manage or reset your advertising identifier and opt out of personalized advertising in your Android device settings, typically under Settings → Google → Ads. You can also review Google’s Privacy Policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+            <p>Where required by applicable law, including in the European Economic Area, the United Kingdom and Switzerland, a consent message provided through Google’s consent management tools may be shown before personalized advertising is used. You can change your advertising choices at any time through the options made available to you.</p>
           </div>
         </article>
 
@@ -472,10 +516,11 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">07</span>
-            <h2>No advertising, analytics or third-party SDKs</h2>
+            <h2>Internet access and advertising</h2>
           </header>
           <div class="card-body">
-            <p>The App does not display advertising. The App does not use advertising networks, analytics services, crash-reporting services, tracking SDKs or other third-party services that collect personal data.</p>
+            <p>The App uses internet access for two purposes: (1) to load and display advertising through Google AdMob, and (2) to check network availability. The App shows advertising provided by Google AdMob.</p>
+            <p>We do not transmit your files, file names, scan results, cleaning history, installed applications list or preferences to any server operated by us. Data that Google AdMob may collect and process in connection with advertising is described in Section 6 of this Policy.</p>
           </div>
         </article>
 
@@ -483,10 +528,10 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">08</span>
-            <h2>Internet access and data transmission</h2>
+            <h2>Automatic deletion</h2>
           </header>
           <div class="card-body">
-            <p>The App does not request internet access and does not transmit your documents, document names, OCR results, spelling-check data, recently opened documents, templates or preferences to us or to any server operated by us.</p>
+            <p>The App may automatically delete certain files that are considered safe to remove, but only if you have enabled this behavior in the App’s settings. You remain in control of what is deleted, and you can disable automatic deletion at any time in the App’s settings.</p>
           </div>
         </article>
 
@@ -497,8 +542,9 @@
             <h2>Children’s privacy</h2>
           </header>
           <div class="card-body">
-            <p>The App is intended for users aged 13 and older and is not directed to children. The Google Play store rating may be 3+ for technical reasons, but the App is not designed or intended for children. We do not knowingly collect personal data from children. Because we do not collect personal data through the App, we do not maintain personal data about children.</p>
-            <p>If you are a parent or guardian and believe that a child has used the App in a way that raises a privacy concern, please contact us at <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
+            <p>The App is intended for users aged 13 and older and is not directed to children. We do not knowingly collect personal data from children. Because we do not collect personal data through the App, we do not maintain personal data about children.</p>
+            <p>The App may be technically available to users below 13 depending on the store rating, but it is not designed or intended for them. If you are a parent or guardian and believe that a child has used the App in a way that raises a privacy concern, please contact us at <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
+            <p>Advertising is provided by Google AdMob and is subject to Google’s policies, including its policies on advertising to children. We do not knowingly request or serve personalized advertising to children.</p>
           </div>
         </article>
 
@@ -510,8 +556,8 @@
           </header>
           <div class="card-body">
             <p>Because we do not collect or maintain personal data about you, we generally cannot identify you or provide access to personal data about you. You may still contact us at <a href="mailto:crp157@proton.me">crp157@proton.me</a> with any privacy question or request.</p>
-            <p>You can remove locally stored App data by deleting documents inside the App where such options are available, clearing the App’s local data in your device settings, or uninstalling the App. Uninstalling the App removes its local data from your device, subject to your device’s own backup and restore settings, which are controlled by you and your operating system.</p>
-            <p>If you are located in a region with data protection laws such as the GDPR, you may have rights regarding personal data. Since we do not collect personal data through the App, we may not be able to fulfill a request to access, correct or delete personal data that we do not hold.</p>
+            <p>You can remove locally stored App preferences by changing them inside the App or by uninstalling the App. Uninstalling the App removes its local data from your device, subject to your device’s own backup and restore settings, which are controlled by you and your operating system.</p>
+            <p>If you are located in a region with data protection laws such as the GDPR, you may have rights regarding personal data. Since we do not collect personal data through the App, we may not be able to fulfill a request to access, correct or delete personal data that we do not hold. Requests relating to data processed by Google AdMob should be directed to Google in accordance with Google’s privacy policies.</p>
           </div>
         </article>
 
@@ -522,7 +568,7 @@
             <h2>Security</h2>
           </header>
           <div class="card-body">
-            <p>We take reasonable measures to keep the App simple and privacy-friendly. Because documents, autosaved data, OCR results, spelling-check data and preferences are processed and stored locally, and because the App does not request internet access or transmit personal data to us, the main protection for your data is the security of your own device. Please use device lock, system updates and other security measures appropriate for your device.</p>
+            <p>We take reasonable measures to keep the App simple and privacy-friendly. Because scanning, analysis and cleaning happen locally and we do not receive your files or preferences, the main protection for your data is the security of your own device. Please use device lock, system updates and other security measures appropriate for your device.</p>
           </div>
         </article>
 
@@ -533,8 +579,8 @@
             <h2>Third-party links</h2>
           </header>
           <div class="card-body">
-            <p>The App does not contain links to the Developer’s website, the Developer’s Google Play developer page, social networks or other external websites.</p>
-            <p>This Privacy Policy is hosted on GitHub at <a href="https://crep-dev.github.io/novawriter-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/novawriter-privacy-policy</a>. When you open this policy page in a browser, GitHub may process technical information such as your IP address as described in GitHub’s Privacy Statement. This processing relates to viewing the policy page, not to the App’s functionality.</p>
+            <p>The App may contain links to the Developer’s website at <a href="https://crep-dev.github.io/" target="_blank" rel="noopener">crep-dev.github.io</a> and to the Developer’s Google Play developer page at <a href="https://play.google.com/store/apps/dev?id=6826123419942290062&amp;hl=uk" target="_blank" rel="noopener">play.google.com/store/apps/dev</a>. These pages are operated outside the App and their own privacy policies apply. We are not responsible for the privacy practices of third-party websites or services.</p>
+            <p>This Privacy Policy is hosted on GitHub at <a href="https://crep-dev.github.io/cleanslate-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/cleanslate-privacy-policy</a>. When you open this policy page, GitHub may process technical information such as your IP address as described in GitHub’s Privacy Statement. This processing relates to viewing the policy page, not to the App’s functionality.</p>
           </div>
         </article>
 
@@ -545,7 +591,7 @@
             <h2>Changes to this Privacy Policy</h2>
           </header>
           <div class="card-body">
-            <p>We may update this Privacy Policy from time to time. The updated version will be posted at <a href="https://crep-dev.github.io/novawriter-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/novawriter-privacy-policy</a> with a new “Last updated” date. If changes are material, we will take reasonable steps to inform users as required by applicable law or Google Play policies.</p>
+            <p>We may update this Privacy Policy from time to time. The updated version will be posted at <a href="https://crep-dev.github.io/cleanslate-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/cleanslate-privacy-policy</a> with a new “Last updated” date. If changes are material, we will take reasonable steps to inform users as required by applicable law or Google Play policies.</p>
           </div>
         </article>
 
@@ -566,10 +612,14 @@
       </div>
 
       <footer class="site-footer">
-        <p><strong>Crep</strong> · NovaWriter · Ukraine</p>
+        <p><strong>Crep</strong> · CleanSlate · Ukraine</p>
         <p><a href="mailto:crp157@proton.me">crp157@proton.me</a></p>
         <p>
-          <a href="https://crep-dev.github.io/novawriter-privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+          <a href="https://play.google.com/store/apps/dev?id=6826123419942290062&amp;hl=uk" target="_blank" rel="noopener">Google Play</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://crep-dev.github.io/" target="_blank" rel="noopener">Website</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://crep-dev.github.io/cleanslate-privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
         </p>
       </footer>
 
@@ -580,16 +630,16 @@
 
       <header class="page-header">
         <h1>Політика конфіденційності</h1>
-        <p class="subtitle">NovaWriter</p>
+        <p class="subtitle">CleanSlate</p>
 
         <div class="meta-card">
           <div class="meta-item">
             <span class="meta-label">Дата набрання чинності</span>
-            <span class="meta-value">21 листопада 2026</span>
+            <span class="meta-value">19 листопада 2026</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Останнє оновлення</span>
-            <span class="meta-value">21 листопада 2026</span>
+            <span class="meta-value">19 листопада 2026</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Контакт</span>
@@ -599,9 +649,17 @@
       </header>
 
       <aside class="intro-card">
-        <p>Ця Політика конфіденційності застосовується до мобільного додатка <strong>NovaWriter</strong> (далі — «Додаток»), опублікованого в Google Play розробником <strong>Crep</strong> (далі — «Розробник», «ми», «нас» або «наш»). Розробник знаходиться в Україні.</p>
+        <p>Ця Політика конфіденційності застосовується до мобільного додатка <strong>CleanSlate</strong> (далі — «Додаток»), опублікованого в Google Play розробником <strong>Crep</strong> (далі — «Розробник», «ми», «нас» або «наш»). Розробник знаходиться в Україні.</p>
         <p>Контактна електронна адреса з питань конфіденційності: <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
         <p>Встановлюючи або використовуючи Додаток, ви погоджуєтеся з цією Політикою конфіденційності. Якщо ви не згодні, будь ласка, не використовуйте Додаток.</p>
+      </aside>
+
+      <!-- Повідомлення про рекламу -->
+      <aside class="ad-notice" role="note" aria-label="Повідомлення про рекламу">
+        <span class="ad-notice-icon" aria-hidden="true">📢</span>
+        <div class="ad-notice-body">
+          <p><strong>Додаток показує рекламу, надану Google AdMob.</strong> AdMob може збирати й обробляти ваш рекламний ідентифікатор та інші дані, як описано в Розділі 6 цієї Політики. Це єдиний рекламний сервіс, який використовує Додаток; інші рекламні мережі, аналітика чи SDK для відстеження не використовуються.</p>
+        </div>
       </aside>
 
       <div class="policy-list">
@@ -613,8 +671,8 @@
             <h2>Короткий огляд</h2>
           </header>
           <div class="card-body">
-            <p>NovaWriter — це текстовий і документний редактор для мобільних пристроїв. Він дозволяє створювати документи, редагувати текст, застосовувати форматування, вставляти таблиці, списки та зображення, використовувати колонтитули, стилі та шаблони, перевіряти орфографію, автоматично зберігати роботу, експортувати документи в PDF, DOCX і TXT, а також друкувати документи.</p>
-            <p>Усі операції створення, редагування, автозбереження документів, перевірки орфографії, OCR (де доступно), експорту та підготовки до друку виконуються локально на вашому пристрої. Додаток не запитує доступ до інтернету, не вимагає облікового запису, не містить реклами, не використовує аналітичні сервіси чи сервіси звітів про збої й не передає ваші документи, назви документів, історію редагування чи налаштування нам або на будь-який сервер, яким ми керуємо.</p>
+            <p>CleanSlate — це інструмент очищення та оптимізації пам’яті пристрою. Він може сканувати пам’ять пристрою, знаходити дублікати файлів, великі файли та APK-файли, аналізувати використання пам’яті, оптимізувати пам’ять і видаляти файли, які ви виберете. Усе сканування, аналіз і очищення виконуються локально на вашому пристрої. Ми не керуємо сервером, не вимагаємо облікового запису й не отримуємо та не зберігаємо ваші файли, назви файлів, вміст пам’яті чи історію очищення.</p>
+            <p>Додаток показує рекламу через Google AdMob. AdMob — це сторонній сервіс, який може збирати й обробляти певні дані, зокрема ваш рекламний ідентифікатор, як описано в Розділі 6 цієї Політики.</p>
           </div>
         </article>
 
@@ -628,15 +686,15 @@
             <p>Ми не збираємо персональні дані про вас. Зокрема, ми не збираємо й не отримуємо:</p>
             <ul>
               <li>ваше ім’я, електронну адресу, номер телефону чи дані облікового запису, оскільки Додаток не має реєстрації чи облікового запису;</li>
-              <li>ваші документи, вміст документів, назви документів, чернетки, автозбережені дані чи історію редагування;</li>
-              <li>результати OCR чи розпізнаний текст;</li>
-              <li>дані перевірки орфографії чи записи словника;</li>
-              <li>нещодавно відкриті документи, шаблони, закладки чи налаштування;</li>
+              <li>ваші файли, назви файлів, вміст файлів, фотографії, відео, аудіо, документи чи вміст пам’яті;</li>
+              <li>історію очищення, результати сканування чи списки дублікатів або великих файлів;</li>
+              <li>список встановлених додатків, окрім як оброблений локально на вашому пристрої для показу вам;</li>
               <li>ваше точне місцезнаходження;</li>
               <li>ваші контакти, камеру, мікрофон чи дані про дзвінки;</li>
-              <li>звіти про збої чи аналітику використання, оскільки Додаток не містить аналітичних сервісів чи сервісів звітів про збої;</li>
-              <li>історію платежів чи покупок, оскільки Додаток не має покупок у додатку, підписок чи платної версії.</li>
+              <li>звіти про збої чи аналітику використання, оскільки Додаток не містить аналітичних сервісів чи сервісів звітів про збої, якими керує розробник;</li>
+              <li>історію платежів чи покупок, оскільки Додаток не має покупок у додатку чи підписок.</li>
             </ul>
+            <p>Хоча ми безпосередньо не збираємо персональні дані, Додаток містить Google AdMob — сторонній рекламний сервіс, який може самостійно збирати й обробляти дані, як описано в Розділі 6 цієї Політики.</p>
           </div>
         </article>
 
@@ -647,8 +705,9 @@
             <h2>Локальна обробка та збереження</h2>
           </header>
           <div class="card-body">
-            <p>Усі операції створення, редагування, форматування, автозбереження документів, перевірки орфографії, OCR (де доступно), експорту та підготовки до друку виконуються локально на вашому пристрої.</p>
-            <p>Додаток зберігає ваші документи, автозбережені дані, чернетки, нещодавно відкриті документи, шаблони й налаштування локально на вашому пристрої. Ці дані не передаються нам. Ви можете видалити локальні дані, видаливши документи всередині Додатка (де такі опції доступні), очистивши локальні дані Додатка в налаштуваннях пристрою або видаливши Додаток.</p>
+            <p>Усі операції сканування, аналізу, порівняння та видалення виконуються локально на вашому пристрої. Додаток зчитує інформацію про пам’ять та статистику використання додатків лише для показу результатів вам і виконання дій, які ви запросили. Єдина функція Додатка, яка потребує доступу до інтернету, — це реклама через Google AdMob, як описано в Розділі 6.</p>
+            <p>Додаток зберігає ваші налаштування локально на пристрої, як-от налаштування очищення, параметри автоматичного видалення, параметри сповіщень і подібні налаштування. Ці налаштування не передаються нам.</p>
+            <p>Ви можете видалити локально збережені налаштування, змінивши їх у Додатку або видаливши Додаток.</p>
           </div>
         </article>
 
@@ -659,12 +718,17 @@
             <h2>Дозволи та можливості пристрою</h2>
           </header>
           <div class="card-body">
-            <p>Додаток розроблений так, щоб працювати без широкого доступу до пам’яті пристрою та без доступу до інтернету.</p>
+            <p>Додаток може запитувати або використовувати такі дозволи та можливості Android. Кожен використовується лише для забезпечення заявленої функціональності Додатка:</p>
             <ul>
-              <li><strong>Без дозволу на інтернет</strong> — Додаток не запитує дозволу на доступ до інтернету й не передає дані через інтернет.</li>
-              <li><strong>Системний вибір файлів замість широкого доступу до пам’яті</strong> — замість запиту доступу до всіх файлів на пристрої Додаток використовує системний вибір файлів Android (Storage Access Framework). Ви вручну вибираєте конкретний файл, який хочете відкрити, і Додаток отримує доступ лише до вибраного файлу чи розташування.</li>
+              <li><strong>Доступ до інтернету та перевірка мережевого з’єднання</strong> — використовується для завантаження реклами через Google AdMob і перевірки доступності з’єднання. Функції очищення працюють без доступу до інтернету.</li>
+              <li><strong>Робота у фоні без переривання</strong> — дозволяє тривалим скануванням і завданням очищення продовжуватися надійно, поки Додаток працює у фоні.</li>
+              <li><strong>Доступ до всіх файлів у пам’яті пристрою</strong> — дозволяє Додатку сканувати пам’ять, виявляти дублікати, великі файли та APK-файли й видаляти вибрані вами файли. Цей доступ використовується лише на вашому пристрої та лише для функцій, які ви запитуєте.</li>
+              <li><strong>Доступ до статистики використання додатків</strong> — дозволяє Додатку показувати вам інформацію про використання додатків і пам’яті на вашому пристрої. Ця інформація обробляється локально й не передається нам.</li>
+              <li><strong>Сповіщення</strong> — дозволяє Додатку показувати вам сповіщення про прогрес, результати та статус.</li>
+              <li><strong>Дозвіл на запит видалення додатків</strong> — дозволяє Додатку попросити систему Android видалити додаток, коли ви вирішите це зробити. Додаток не може видаляти додатки без вашого відома й не може змінювати інші додатки.</li>
+              <li><strong>Запобігання засинанню пристрою під час роботи</strong> — підтримує активність пристрою, поки триває сканування чи очищення, щоб завдання могло завершитися.</li>
+              <li><strong>Доступ до рекламного ідентифікатора</strong> — дозволяє Google AdMob отримати доступ до вашого рекламного ідентифікатора для рекламних цілей, як описано в Розділі 6.</li>
             </ul>
-            <p>Інші можливості пристрою, які використовує Додаток, обмежені забезпеченням функцій редагування, перегляду, експорту та друку на вашому пристрої. Додаток не використовує ці можливості для збору чи передачі персональних даних.</p>
           </div>
         </article>
 
@@ -672,11 +736,10 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">05</span>
-            <h2>Доступ до файлів і операції з документами</h2>
+            <h2>Список встановлених додатків</h2>
           </header>
           <div class="card-body">
-            <p>Додаток може відкривати документи, які ви вибираєте через системний вибір файлів Android. Він може створювати й редагувати документи, автоматично зберігати роботу, експортувати документи в PDF, DOCX і TXT та готувати документи до друку. Ці операції виконуються локально на вашому пристрої.</p>
-            <p>Якщо ви вирішите поділитися документом або надрукувати його через системні функції поширення чи друку вашого пристрою, документ може бути переданий сторонньому додатку чи службі друку, які ви виберете. Такі сторонні додатки й сервіси працюють відповідно до їхніх власних політик конфіденційності. Ми не контролюємо їх і не отримуємо ваш документ через ці дії.</p>
+            <p>Додаток може показувати список додатків, встановлених на вашому пристрої. Цей список генерується й обробляється локально на вашому пристрої виключно для того, щоб ви могли його побачити й вибрати, що очистити чи видалити. Ми не отримуємо, не зберігаємо й не передаємо цей список на наші сервери. Додаток не може контролювати, змінювати чи втручатися в роботу інших додатків.</p>
           </div>
         </article>
 
@@ -684,11 +747,14 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">06</span>
-            <h2>OCR і перевірка орфографії</h2>
+            <h2>Реклама та сторонні сервіси</h2>
           </header>
           <div class="card-body">
-            <p>Якщо Додаток пропонує OCR або розпізнавання тексту, ця обробка виконується локально на вашому пристрої. Розпізнаний текст і результати OCR не передаються нам.</p>
-            <p>Перевірка орфографії та пов’язана мовна обробка виконуються локально на вашому пристрої. Дані перевірки орфографії не передаються нам.</p>
+            <p>Додаток показує рекламу, надану Google AdMob — сервісом, яким керує Google. AdMob може збирати й обробляти такі дані, як ваш рекламний ідентифікатор (Advertising ID), IP-адреса, приблизне місцезнаходження, визначене за IP-адресою, інформація про пристрій, версія операційної системи, інформація про взаємодію з рекламою, як-от покази й кліки, а також діагностична інформація. Ці дані збираються й обробляються Google та його рекламними партнерами відповідно до власних політик конфіденційності Google, а не нами.</p>
+            <p>Ми не отримуємо ваш рекламний ідентифікатор чи інші персональні дані від AdMob. Ми не використовуємо інші рекламні мережі, аналітичні сервіси, сервіси звітів про збої чи SDK для відстеження.</p>
+            <p>Дізнатися про те, як Google використовує дані з додатків, що використовують його сервіси, можна тут: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
+            <p>Ви можете керувати своїм рекламним ідентифікатором або скинути його та відмовитися від персоналізованої реклами в налаштуваннях пристрою Android, зазвичай у розділі Налаштування → Google → Реклама. Ви також можете ознайомитися з Політикою конфіденційності Google за адресою <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+            <p>Якщо цього вимагає застосовне законодавство, зокрема в Європейській економічній зоні, Великій Британії та Швейцарії, перед використанням персоналізованої реклами може показуватися повідомлення про згоду, надане через інструменти управління згодою Google. Ви можете будь-коли змінити свої рекламні налаштування через доступні вам опції.</p>
           </div>
         </article>
 
@@ -696,10 +762,11 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">07</span>
-            <h2>Відсутність реклами, аналітики та сторонніх SDK</h2>
+            <h2>Доступ до інтернету та реклама</h2>
           </header>
           <div class="card-body">
-            <p>Додаток не показує рекламу. Додаток не використовує рекламні мережі, аналітичні сервіси, сервіси звітів про збої, SDK для відстеження чи інші сторонні сервіси, що збирають персональні дані.</p>
+            <p>Додаток використовує доступ до інтернету з двох причин: (1) для завантаження й показу реклами через Google AdMob, і (2) для перевірки доступності мережі. Додаток показує рекламу, надану Google AdMob.</p>
+            <p>Ми не передаємо ваші файли, назви файлів, результати сканування, історію очищення, список встановлених додатків чи налаштування на жоден сервер, яким ми керуємо. Дані, які Google AdMob може збирати й обробляти у зв’язку з рекламою, описано в Розділі 6 цієї Політики.</p>
           </div>
         </article>
 
@@ -707,10 +774,10 @@
         <article class="policy-card">
           <header class="card-header">
             <span class="section-num">08</span>
-            <h2>Доступ до інтернету та передача даних</h2>
+            <h2>Автоматичне видалення</h2>
           </header>
           <div class="card-body">
-            <p>Додаток не запитує доступ до інтернету й не передає ваші документи, назви документів, результати OCR, дані перевірки орфографії, нещодавно відкриті документи, шаблони чи налаштування нам або на будь-який сервер, яким ми керуємо.</p>
+            <p>Додаток може автоматично видаляти певні файли, які вважаються безпечними для видалення, але лише якщо ви ввімкнули цю поведінку в налаштуваннях Додатка. Ви зберігаєте контроль над тим, що видаляється, і можете будь-коли вимкнути автоматичне видалення в налаштуваннях Додатка.</p>
           </div>
         </article>
 
@@ -721,8 +788,9 @@
             <h2>Конфіденційність дітей</h2>
           </header>
           <div class="card-body">
-            <p>Додаток призначений для користувачів віком від 13 років і не орієнтований на дітей. Рейтинг у Google Play може бути 3+ з технічних причин, але Додаток не розроблений і не призначений для дітей. Ми свідомо не збираємо персональні дані дітей. Оскільки ми не збираємо персональні дані через Додаток, ми не зберігаємо персональні дані про дітей.</p>
-            <p>Якщо ви батько, мати чи опікун і вважаєте, що дитина використала Додаток у спосіб, що викликає занепокоєння щодо конфіденційності, зв’яжіться з нами за адресою <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
+            <p>Додаток призначений для користувачів віком від 13 років і не орієнтований на дітей. Ми свідомо не збираємо персональні дані дітей. Оскільки ми не збираємо персональні дані через Додаток, ми не зберігаємо персональні дані про дітей.</p>
+            <p>Додаток може бути технічно доступним користувачам до 13 років залежно від вікового рейтингу в магазині, але він не розроблений і не призначений для них. Якщо ви батько, мати чи опікун і вважаєте, що дитина використала Додаток у спосіб, що викликає занепокоєння щодо конфіденційності, зв’яжіться з нами за адресою <a href="mailto:crp157@proton.me">crp157@proton.me</a>.</p>
+            <p>Реклама надається Google AdMob і підпадає під політики Google, включно з його політиками щодо реклами для дітей. Ми свідомо не запитуємо й не показуємо персоналізовану рекламу дітям.</p>
           </div>
         </article>
 
@@ -734,8 +802,8 @@
           </header>
           <div class="card-body">
             <p>Оскільки ми не збираємо й не зберігаємо персональні дані про вас, ми зазвичай не можемо ідентифікувати вас або надати доступ до персональних даних про вас. Ви все одно можете зв’язатися з нами за адресою <a href="mailto:crp157@proton.me">crp157@proton.me</a> з будь-яким питанням чи запитом щодо конфіденційності.</p>
-            <p>Ви можете видалити локально збережені дані Додатка, видаливши документи всередині Додатка (де такі опції доступні), очистивши локальні дані Додатка в налаштуваннях пристрою або видаливши Додаток. Видалення Додатка видаляє його локальні дані з вашого пристрою з урахуванням налаштувань резервного копіювання та відновлення вашого пристрою, якими керуєте ви та ваша операційна система.</p>
-            <p>Якщо ви перебуваєте в регіоні з законами про захист даних (наприклад, GDPR), ви можете мати права щодо персональних даних. Оскільки ми не збираємо персональні дані через Додаток, ми можемо бути не в змозі виконати запит на доступ, виправлення чи видалення персональних даних, яких ми не зберігаємо.</p>
+            <p>Ви можете видалити локально збережені налаштування Додатка, змінивши їх у Додатку або видаливши Додаток. Видалення Додатка видаляє його локальні дані з вашого пристрою з урахуванням налаштувань резервного копіювання та відновлення вашого пристрою, якими керуєте ви та ваша операційна система.</p>
+            <p>Якщо ви перебуваєте в регіоні з законами про захист даних (наприклад, GDPR), ви можете мати права щодо персональних даних. Оскільки ми не збираємо персональні дані через Додаток, ми можемо бути не в змозі виконати запит на доступ, виправлення чи видалення персональних даних, яких ми не зберігаємо. Запити щодо даних, які обробляє Google AdMob, слід надсилати Google відповідно до політик конфіденційності Google.</p>
           </div>
         </article>
 
@@ -746,7 +814,7 @@
             <h2>Безпека</h2>
           </header>
           <div class="card-body">
-            <p>Ми вживаємо розумних заходів, щоб Додаток залишався простим і дружнім до конфіденційності. Оскільки документи, автозбережені дані, результати OCR, дані перевірки орфографії та налаштування обробляються й зберігаються локально, а Додаток не запитує доступ до інтернету й не передає персональні дані нам, основна гарантія безпеки ваших даних — це безпека вашого власного пристрою. Будь ласка, використовуйте блокування пристрою, оновлення системи та інші доцільні заходи безпеки.</p>
+            <p>Ми вживаємо розумних заходів, щоб Додаток залишався простим і дружнім до конфіденційності. Оскільки сканування, аналіз і очищення виконуються локально, а ми не отримуємо ваші файли чи налаштування, основна гарантія безпеки ваших даних — це безпека вашого власного пристрою. Будь ласка, використовуйте блокування пристрою, оновлення системи та інші доцільні заходи безпеки.</p>
           </div>
         </article>
 
@@ -757,8 +825,8 @@
             <h2>Посилання на треті сторони</h2>
           </header>
           <div class="card-body">
-            <p>Додаток не містить посилань на вебсайт Розробника, сторінку розробника в Google Play, соціальні мережі чи інші зовнішні вебсайти.</p>
-            <p>Ця Політика конфіденційності розміщена на GitHub за адресою <a href="https://crep-dev.github.io/novawriter-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/novawriter-privacy-policy</a>. Коли ви відкриваєте цю сторінку політики в браузері, GitHub може обробляти технічну інформацію, як-от вашу IP-адресу, згідно із Заявою про конфіденційність GitHub. Ця обробка стосується перегляду сторінки політики, а не функціональності Додатка.</p>
+            <p>Додаток може містити посилання на вебсайт Розробника за адресою <a href="https://crep-dev.github.io/" target="_blank" rel="noopener">crep-dev.github.io</a> та на сторінку розробника в Google Play за адресою <a href="https://play.google.com/store/apps/dev?id=6826123419942290062&amp;hl=uk" target="_blank" rel="noopener">play.google.com/store/apps/dev</a>. Ці сторінки працюють поза межами Додатка, і до них застосовуються їхні власні політики конфіденційності. Ми не несемо відповідальності за практики конфіденційності сторонніх вебсайтів чи сервісів.</p>
+            <p>Ця Політика конфіденційності розміщена на GitHub за адресою <a href="https://crep-dev.github.io/cleanslate-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/cleanslate-privacy-policy</a>. Коли ви відкриваєте цю сторінку, GitHub може обробляти технічну інформацію, як-от вашу IP-адресу, згідно із Заявою про конфіденційність GitHub. Ця обробка стосується перегляду сторінки політики, а не функціональності Додатка.</p>
           </div>
         </article>
 
@@ -769,7 +837,7 @@
             <h2>Зміни до цієї Політики конфіденційності</h2>
           </header>
           <div class="card-body">
-            <p>Ми можемо час від часу оновлювати цю Політику конфіденційності. Оновлена версія буде опублікована за адресою <a href="https://crep-dev.github.io/novawriter-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/novawriter-privacy-policy</a> з новою датою «Останнє оновлення». Якщо зміни суттєві, ми вживемо розумних заходів, щоб повідомити користувачів, як того вимагає застосовне законодавство чи політики Google Play.</p>
+            <p>Ми можемо час від часу оновлювати цю Політику конфіденційності. Оновлена версія буде опублікована за адресою <a href="https://crep-dev.github.io/cleanslate-privacy-policy/" target="_blank" rel="noopener">crep-dev.github.io/cleanslate-privacy-policy</a> з новою датою «Останнє оновлення». Якщо зміни суттєві, ми вживемо розумних заходів, щоб повідомити користувачів, як того вимагає застосовне законодавство чи політики Google Play.</p>
           </div>
         </article>
 
@@ -790,10 +858,14 @@
       </div>
 
       <footer class="site-footer">
-        <p><strong>Crep</strong> · NovaWriter · Україна</p>
+        <p><strong>Crep</strong> · CleanSlate · Україна</p>
         <p><a href="mailto:crp157@proton.me">crp157@proton.me</a></p>
         <p>
-          <a href="https://crep-dev.github.io/novawriter-privacy-policy/" target="_blank" rel="noopener">Політика конфіденційності</a>
+          <a href="https://play.google.com/store/apps/dev?id=6826123419942290062&amp;hl=uk" target="_blank" rel="noopener">Google Play</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://crep-dev.github.io/" target="_blank" rel="noopener">Вебсайт</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://crep-dev.github.io/cleanslate-privacy-policy/" target="_blank" rel="noopener">Політика конфіденційності</a>
         </p>
       </footer>
 
@@ -807,8 +879,8 @@
       const buttons = document.querySelectorAll(".lang-btn");
       const contents = document.querySelectorAll(".lang-content");
       const titles = {
-        en: "Privacy Policy — NovaWriter",
-        uk: "Політика конфіденційності — NovaWriter"
+        en: "Privacy Policy — CleanSlate",
+        uk: "Політика конфіденційності — CleanSlate"
       };
 
       function setLang(lang) {
